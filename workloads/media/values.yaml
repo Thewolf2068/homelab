@@ -110,7 +110,7 @@ calibre:
   enabled: true
   image:
     repository: "lscr.io/linuxserver/calibre"
-    tag: "9.16.0@sha256:4b1673b28f18c170e8d6c48c791e67520df44dc4f9b9e8f63fef21d23910abab"
+    tag: "9.20.0@sha256:c70c417326a95bd2c72454c1c50448887af416b45ecc97145a4d7731b7b22612"
   port: "8080"
   subdomain: "calibre"
 
