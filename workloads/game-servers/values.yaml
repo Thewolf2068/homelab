@@ -8,7 +8,7 @@ mc-router:
   enabled: true
   image:
     repository: "itzg/mc-router"
-    tag: "1.47.2@sha256:64ae69eaa7a6800a79bbf962f027f4020878efa25183359115bc7f6ee569c36e"
+    tag: "1.58.1@sha256:4bec621e4f1db1e1b92dea297f5aeb8dcccd557eb44190568111c37e42beeb92"
   watchNamespace: "game-servers"
 
 minecraft-vanilla:
