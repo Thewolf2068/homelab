@@ -33,7 +33,7 @@ upgradeCRDs: false
 kubectl:
   image:
     repository: alpine/kubectl
-    tag: 1.37.1@sha256:b568e8beb6a79aee269c142343078a278b85e7710f1c0e7d8d6b21d1eb566a48
+    tag: 1.38.0@sha256:e76e68c8b9f3423f08ac5b601bccf1b15c7e1cc9e02bab147ac3fb064d7f4569
 
 schedules:
   media-pvc-backup:
