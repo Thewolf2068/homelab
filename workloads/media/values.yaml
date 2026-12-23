@@ -142,7 +142,7 @@ ntfy:
   enabled: true
   image:
     repository: "binwiederhier/ntfy"
-    tag: "v2.29@sha256:4c599cf0818965782f93f652bd843e92714992e84d6b88ad17713dc0951cda1f"
+    tag: "v2.39@sha256:0d9454429e6ae94723076da75068319e9ad6a9a0d1a4cf73004ba9f21a48e16d"
   port: 80
   subdomain: "ntfy"
 
